@@ -10,8 +10,8 @@ I work from first principles: take the business problem, find the constraint, an
 
 | | |
 |---|---|
-| **Briskk AI**, Co-founder & CTO | May 2024 - present |
-| **Coinbase**, Senior Software Engineer: payment and send flows, full stack and mobile (React Native) | Dec 2021 - May 2024 |
+| **Briskk AI**, Co-founder & CTO: led product, AI and engineering, with a team of up to 7 engineers, now alongside AI coding agents | May 2024 - present |
+| **Coinbase**, Senior Software Engineer: crypto payment and send flows used by Coinbase customers, from database design and GraphQL to the web and mobile app (React Native); part of the move from a Rails monolith to services | Dec 2021 - May 2024 |
 | **Walmart Labs India**, Senior Software Engineer: order history and tracking | Jul 2019 - Dec 2021 |
 | **Omuni (Arvind Internet)**, Software Development Engineer: omnichannel retail | Nov 2016 - Jul 2019 |
 | **Moonraft Innovation Labs**, Senior Front-end Developer: internet banking | Jun 2013 - Nov 2016 |
@@ -48,6 +48,8 @@ It ships changes for live brands every day. Work done with Claude carries its co
 
 ## Work with me
 
-I take a small number of fractional CTO and architecture engagements: a 2-week production readiness review of an AI agent or workflow, or a 4-week pilot that puts one workflow into production on your own systems.
+I take a small number of fractional CTO and architecture engagements: a 2-week production readiness review of an AI agent or workflow ([see a sample report](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Sample-Readiness-Review.md)), or a 4-week pilot that puts one workflow into production on your own systems.
+
+Based in Bengaluru (IST); overlaps US mornings and European working hours. Fractional from 10-15 hours a week.
 
 [LinkedIn](https://www.linkedin.com/in/nitishbhushan02/) · [Book a 20-minute call](https://calendar.app.google/7gc7M4DwgjXxYRMr7)
