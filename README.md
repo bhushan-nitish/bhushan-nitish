@@ -1,44 +1,45 @@
 # Nitish Bhushan
 
-**Co-founder & CTO @ [Briskk](https://briskk.ai) · I built an agent-native software factory that ships production software every day · ex-Coinbase, Walmart Labs**
+**Co-founder & CTO @ [Briskk](https://briskk.ai) · I build AI systems that run in production, and the AI-driven engineering process that ships them every day · ex-Coinbase, Walmart Labs**
 
-13+ years building commerce and high-scale systems at Omuni, Walmart Labs and Coinbase. Now Co-founder & CTO of Briskk, where I lead product, AI and engineering for a vertical AI revenue-execution platform for high-ticket retail. It is live with multiple retail brands across a 40+ store footprint and has handled 20,000+ customer conversations.
+13+ years building commerce and high-scale systems at Omuni, Walmart Labs and Coinbase. Now Co-founder & CTO of Briskk, where I lead product, AI and engineering for an AI platform that helps high-ticket retail brands close the sales they would otherwise lose. It is live with multiple retail brands across a 40+ store footprint and has handled 20,000+ customer conversations.
 
 I work from first principles: take the business problem, find the constraint, and build the system and the process that solve it.
 
-## How I build: an agent-native software factory
+## Experience
 
-Since mid-2025 I have built Briskk's engineering as a software factory. AI coding agents do most of the building. I set the direction, the architecture and the rules.
+| | |
+|---|---|
+| **Briskk AI**, Co-founder & CTO | May 2024 - present |
+| **Coinbase**, Senior Software Engineer: payment and send flows, full stack and mobile (React Native) | Dec 2021 - May 2024 |
+| **Walmart Labs India**, Senior Software Engineer: order history and tracking | Jul 2019 - Dec 2021 |
+| **Omuni (Arvind Internet)**, Software Development Engineer: omnichannel retail | Nov 2016 - Jul 2019 |
+| **Moonraft Innovation Labs**, Senior Front-end Developer: internet banking | Jun 2013 - Nov 2016 |
 
-- **Parallel owners.** Ten Claude Code threads, each owning one area, hand work to each other in writing. Every ruling is recorded.
-- **Checks before merge.** Hooks refuse known wrong actions before they run. A critic agent that did not write a change reviews it, and a separate verify step checks it again.
-- **Automatic deploys.** A deploy box ships the core services with a health check and rollback, and freezes itself after two rollbacks in a day.
-- **Proof the checks work.** Nightly runs plant known faults to confirm the checks still fire.
+## What Briskk does
 
-What that looked like, 7 to 13 December 2026:
+A brand's CRM, ERP and online store record what happened to every enquiry. They don't make the next thing happen, so enquiries go cold and sales are lost. Briskk reads those systems and the customer conversation, works out why each open enquiry is stuck, picks the next step, gets it done by the customer, the sales staff or the system, and reports the outcome in rupees.
 
-- 558 pull requests merged, about 80 a day, across the two core product services and the factory's own tooling.
-- 1,532 agent jobs (build, fix, critic, verify) across all repositories.
+- **The AI proposes; code decides.** Every write that matters passes fixed checks before it reaches the brand's systems.
+- **Integrations:** Shopify, Zoho CRM, ERPNext, Salesforce, Freshsales and WhatsApp Business; Odoo being integrated now.
+- **Reliability:** evaluation on replayed conversations, replay tests, tracing, cost and latency per task, and about 35 written incident reviews.
+- **Infrastructure:** multi-tenant backends on AWS (EC2, Linux), Docker, CI/CD with GitHub Actions, DNS and email authentication.
+
+## How we build: AI agents, with checks around them
+
+Since mid-2025, AI coding agents (Claude Code) write most of Briskk's code. I set the architecture and the rules; automated checks enforce them.
+
+- **One owner per area.** Each agent session owns one part of the system and hands work to the next in writing. Every decision is recorded.
+- **Reviewed before merge.** Scripts block known mistakes before they run. A second AI agent that did not write a change reviews it, and a separate step verifies it.
+- **Safe deploys.** Releases go out automatically with a health check and an automatic rollback.
+- **Checks that are tested.** Every night we plant known faults to confirm the checks still catch them.
 
 It ships changes for live brands every day. Work done with Claude carries its co-author credit.
 
-## What I own
-
-Seven repositories (Elixir/Phoenix, Python/FastAPI, Node, React), the AWS infrastructure, the deploys and the security of the whole platform.
-
-## What it delivers
-
-Revenue execution. For every open enquiry on any channel, the platform works out why it is stuck, picks the next best action, gets it done (by the customer, staff or the system), and proves the outcome in rupees. The leakage and attribution reports show that money to the brand.
-
-- **Systems of record to systems of execution:** agents that read CRM, ERP, commerce and messaging data and act on it, in any vertical. Integrations with Shopify, Zoho CRM, ERPNext, Salesforce, Freshsales and WhatsApp Business; Odoo being integrated now.
-- **Production AI agents:** stateful runtimes, context, next-best actions and checked execution, on models chosen per task for cost, accuracy and latency together.
-- **Agent reliability:** deterministic validation, replay and evaluation, observability, incident analysis.
-- **Platform and infrastructure:** multi-tenant backends, events, APIs; AWS (EC2, Linux), Docker, CI/CD with GitHub Actions, DNS and email authentication.
-
 ## Selected public proof
 
-- **[Case study: Briskk, from systems of record to systems of execution (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: what we built, the factory behind it, and one failure traced start to finish.
-- **[completion-claim-kit](https://github.com/bhushan-nitish/completion-claim-kit)**: when is an agent's "done" really done? 40 completion claims from our agents, 11 seeded false, four judges. Checked against the repository, an exact rule caught all 11.
+- **[Case study: Briskk, from systems of record to systems of execution (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: what we built, how we build it, and one failure traced start to finish.
+- **[completion-claim-kit](https://github.com/bhushan-nitish/completion-claim-kit)**: when an AI agent says "done", is it? 40 completion claims from our agents, 11 of them planted false, four judges. Checked against the code itself, a simple rule caught all 11.
 - **[Briskk: WhatsApp Store-Staff Copilot for Retail](https://devpost.com/software/briskk-whatsapp-store-staff-copilot-for-retail)**: submitted to the Accel + Anthropic Dev Day Community Showcase.
 
 ## Stack
