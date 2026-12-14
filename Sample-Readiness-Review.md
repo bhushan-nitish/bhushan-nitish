@@ -10,7 +10,7 @@
 
 ## 1. Summary
 
-**Verdict: not ready yet; ready in about 3 weeks if the four blocking fixes land.**
+**Verdict: not ready yet; ready about 3 weeks after this report if the four blocking fixes land.** (The review itself takes 2 weeks; the plan below is the client's fix work after it, with a re-check at the end.)
 
 The agent answers well when it has the facts. It fails when it does not: it fills gaps with confident guesses, and one of those paths can move money. Nothing today would catch a bad release before customers see it.
 
@@ -45,7 +45,7 @@ The agent answers well when it has the facts. It fails when it does not: it fill
 3. Every tool that changes data (refunds, account edits) is guarded in code, not in the prompt.
 4. One known-bad case is planted in every test run, to prove the checks still catch it.
 
-## 5. Plan
+## 5. Plan after the review
 
 | Week | Work | Owner |
 |---|---|---|

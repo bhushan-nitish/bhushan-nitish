@@ -8,7 +8,7 @@ I work from first principles: take the business problem, find the constraint, an
 
 ## Results
 
-- **₹89 lakh of orders** at a furniture retailer (348 orders, Aug-Dec 2026) came from customers our AI agent had spoken to first. On track to pass **₹1 crore by mid-January 2027**.
+- **₹89 lakh of orders** at a furniture retailer (348 orders, Aug-Dec 2026) came from customers our AI agent had spoken to first. On track to pass **₹1 crore by mid-January 2027**. (Attribution from the brand's own order records, not a controlled test.)
 - Leads our agent touched **converted about 2x as often** (5.8% vs 3.0%).
 - Customers contacted within 24 hours **ordered about 4x as often** (12.2% vs 3.3%). Every week the platform flags about 120 high-intent enquiries that got no staff follow-up in that window, so they can be saved.
 - **Replies in about 10 seconds, 24x7**, with 95% of chats answered; used by about 120 store staff a month.
