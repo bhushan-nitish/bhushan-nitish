@@ -32,7 +32,7 @@ Integrations: **WhatsApp Business, Shopify, Zoho CRM, ERPNext**, plus **Salesfor
 
 ## Selected public proof
 
-- **[Case study: Briskk, production AI agents and business-system integration (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: architecture, reliability practice and one failure traced start to finish.
+- **[Case study: Briskk, from systems of record to systems of execution (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: what we built, the agent-native software factory behind it, and one failure traced start to finish.
 - **[Briskk — WhatsApp Store-Staff Copilot for Retail](https://devpost.com/software/briskk-whatsapp-store-staff-copilot-for-retail)**
   Accel + Anthropic Dev Day Community Showcase: architecture and delivery across agent runtime, state/retrieval, multi-tenant configuration, integrations, attribution and observability.
 - **[Briskk](https://briskk.ai)**: vertical AI and revenue execution for high-ticket retail.
