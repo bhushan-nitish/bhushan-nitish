@@ -1,47 +1,41 @@
 # Nitish Bhushan
 
-**Co-founder & CTO @ [Briskk](https://briskk.ai) · Full-stack + Applied AI Engineer · Architect · ex-Coinbase & Walmart Labs**
+**Co-founder & CTO @ [Briskk](https://briskk.ai) · I build AI systems that run in production, and the engineering that keeps them running · ex-Coinbase, Walmart Labs**
 
-I build AI systems that move from understanding to action, and hold up in production.
+13+ years building commerce and high-scale systems at Omuni, Walmart Labs and Coinbase. Now Co-founder & CTO of Briskk, where I lead product, AI and engineering for a vertical AI revenue-execution platform for high-ticket retail. It is live with multiple retail brands across a 40+ store footprint and has handled 20,000+ customer conversations.
 
-13+ years across omnichannel retail at Omuni, commerce at Walmart Labs and high-scale systems at Coinbase. Now Co-founder & CTO of Briskk, where I lead the architecture and engineering of a vertical AI revenue-execution platform for high-ticket retail. It is deployed with multiple retail brands representing a 40+ store footprint and has handled 20,000+ customer conversations.
+I work from first principles: take the business problem, find the constraint, and build the system, the team and the process that solve it.
 
 ## What I work on
 
-- **Production AI agents**: stateful runtimes, context, next-best actions and safe execution, built on GPT (Azure OpenAI) and Claude models, chosen per task on cost, accuracy and latency
-- **Systems of record to systems of execution**: agents over CRM, ERP, ticketing, commerce and messaging data, in any vertical; integrations with Salesforce, Zoho CRM, Freshsales, ERPNext, Shopify and WhatsApp Business
-- **Agent reliability**: deterministic validation, replay/evaluation, observability and incident analysis
-- **Human-in-the-loop systems**: staff handoff, approval boundaries and outcome evidence
-- **Backend & platform architecture**: multi-tenant systems, events, APIs and integrations
+- **Systems of record to systems of execution**: agents that read CRM, ERP, commerce and messaging data and act on it, in any vertical. Integrations with Shopify, Zoho CRM, ERPNext, Salesforce, Freshsales and WhatsApp Business; Odoo being integrated now.
+- **Production AI agents**: stateful runtimes, context, next-best actions and checked execution, on GPT and Claude models chosen per task for cost, accuracy and latency.
+- **Agent reliability**: deterministic validation, replay and evaluation, observability, incident analysis.
+- **Platform and infrastructure**: multi-tenant backends, events, APIs; AWS (EC2, Linux), Docker, CI/CD with GitHub Actions, DNS and email authentication.
 
-## How I build: with Claude and GPT, openly
+## How I build: an agent-native software factory
 
-I own the design and the decisions. Claude Code is my pairing partner for code, tests and incident analysis; GPT is a second reviewer on plans and designs.
+Since mid-2025 I have built Briskk's engineering into a software factory where AI coding agents do most of the building, and I set the direction and the rules:
 
-- **Multi-agent build and review**: a small engineering team working alongside coordinated AI coding and review agents with typed handoffs
-- **Critics before shipping**: changes are reviewed by an agent that did not write them and is told to find the flaw
-- **Evidence before claims**: "it works" means a test run or a production record, not a reading of the code
+- Claude Code threads each own an area and hand work to each other in writing; every ruling is recorded.
+- Hooks refuse known wrong actions before they run.
+- A critic agent that did not write a change reviews it, and a model from another family reviews it too.
+- Nightly runs plant known faults to prove the checks still fire.
 
-Work done with Claude carries its co-author credit.
-
-## Stack
-
-**TypeScript · Node · React · Python · FastAPI · Elixir · Phoenix · PostgreSQL · pgvector · MongoDB · Redis · AWS · OpenTelemetry · Grafana**
-
-Integrations: **WhatsApp Business, Shopify, Zoho CRM, ERPNext**, plus **Salesforce and Freshsales/Freshworks adapters**.
+It ships production changes for live brands every day. Work done with Claude carries its co-author credit.
 
 ## Selected public proof
 
-- **[Case study: Briskk, from systems of record to systems of execution (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: what we built, the agent-native software factory behind it, and one failure traced start to finish.
-- **[Briskk — WhatsApp Store-Staff Copilot for Retail](https://devpost.com/software/briskk-whatsapp-store-staff-copilot-for-retail)**
-  Accel + Anthropic Dev Day Community Showcase: architecture and delivery across agent runtime, state/retrieval, multi-tenant configuration, integrations, attribution and observability.
-- **[Briskk](https://briskk.ai)**: vertical AI and revenue execution for high-ticket retail.
+- **[Case study: Briskk, from systems of record to systems of execution (PDF)](https://github.com/bhushan-nitish/bhushan-nitish/blob/main/Briskk-Case-Study.pdf)**: what we built, the factory behind it, and one failure traced start to finish.
+- **[completion-claim-kit](https://github.com/bhushan-nitish/completion-claim-kit)**: when is an agent's "done" really done? 40 completion claims from our agents, 11 seeded false, four judges; checked against the repository, an exact rule caught all 11.
+- **[Briskk: WhatsApp Store-Staff Copilot for Retail](https://devpost.com/software/briskk-whatsapp-store-staff-copilot-for-retail)**: Accel + Anthropic Dev Day Community Showcase.
 
-## In progress
+## Stack
 
-- **production-ai-agent-reliability**: open-source patterns for production agents (validation, safe fallbacks, replay/evaluation, observability). Patterns only, no Briskk code.
-- **Writing**: technical notes and reading notes from the last two years of this work.
+**Python · FastAPI · Elixir · Phoenix · TypeScript · Node · React · React Native · Expo · PostgreSQL · pgvector · MongoDB · Redis · AWS · Docker · GitHub Actions · OpenTelemetry · Grafana · Claude Code**
 
-I help teams move from an AI prototype to a production system they can depend on.
+## Work with me
 
-[LinkedIn](https://www.linkedin.com/in/nitishbhushan02/)
+I take a small number of fractional CTO and architecture engagements: a 2-week production readiness review of an AI agent or workflow, or a 4-week pilot that puts one workflow into production on your own systems.
+
+[LinkedIn](https://www.linkedin.com/in/nitishbhushan02/) · [Book a 20-minute call](https://calendar.app.google/7gc7M4DwgjXxYRMr7)
