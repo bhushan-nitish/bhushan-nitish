@@ -2,9 +2,17 @@
 
 **Co-founder & CTO @ [Briskk](https://briskk.ai) · I build AI systems that run in production, and the AI-driven engineering process that ships them every day · ex-Coinbase, Walmart Labs**
 
-13+ years building commerce and high-scale systems at Omuni, Walmart Labs and Coinbase. Now Co-founder & CTO of Briskk, where I lead product, AI and engineering for an AI platform that helps high-ticket retail brands close the sales they would otherwise lose. It is live with multiple retail brands across a 40+ store footprint and has handled 20,000+ customer conversations.
+13+ years building commerce and high-scale systems at Omuni, Walmart Labs and Coinbase. Now Co-founder & CTO of Briskk, where I lead product, AI and engineering for an AI platform that helps high-ticket retail brands close the sales they would otherwise lose. It is live with multiple retail brands across a 40+ store footprint and has handled 42,000+ customer conversations with about 21,000 customers.
 
 I work from first principles: take the business problem, find the constraint, and build the system and the process that solve it.
+
+## Results
+
+- **₹89 lakh of orders** at a 13-store furniture retailer (348 orders, Aug-Dec 2026) came from customers our AI agent had spoken to first. On track to pass **₹1 crore by mid-January 2027**.
+- Leads our agent touched **converted about 2x as often** (5.8% vs 3.0%).
+- Customers contacted within 24 hours **ordered about 4x as often** (12.2% vs 3.3%). Every week the platform flags about 120 high-intent enquiries that got no staff follow-up in that window, so they can be saved.
+- **Replies in about 10 seconds, 24x7**, with 95% of chats answered; used by about 120 store staff a month.
+- Our order matching **reproduces the brand's own books to the rupee**, and 92% of orders tie back to the lead they came from.
 
 ## Experience
 
@@ -34,7 +42,7 @@ Since mid-2025, AI coding agents (Claude Code) write most of Briskk's code. I se
 - **Safe deploys.** Releases go out automatically with a health check and an automatic rollback.
 - **Checks that are tested.** Every night we plant known faults to confirm the checks still catch them.
 
-It ships changes for live brands every day. Work done with Claude carries its co-author credit.
+As we invested in these checks, the factory's error rate fell from about 15% to about 8%. It ships changes for live brands every day. Work done with Claude carries its co-author credit.
 
 ## Selected public proof
 
